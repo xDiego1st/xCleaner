@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-label="xCleaner Cargo Workspace and Safety Architecture">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="620" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1118" height="618" rx="17" fill="none" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Title -->
+  <text x="44" y="52" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="22" font-weight="700">xCleaner — Cargo Workspace &amp; Defense-in-Depth Architecture</text>
+  <text x="44" y="76" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="13">Single pure-Rust engine shared across Tauri v2 Desktop App (7.8 MB), macOS Menu Bar Monitor, Headless CLI (2.3 MB), and launchd</text>
+
+  <!-- Row 1: User Surfaces -->
+  <rect x="44" y="102" width="1032" height="122" rx="14" fill="#161b22" stroke="#263042" stroke-width="1.5"/>
+  <text x="64" y="128" fill="#22d3ee" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="0.06em">USER SURFACES &amp; AUTOMATION</text>
+
+  <rect x="64" y="142" width="232" height="66" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="80" y="168" fill="#f8fafc" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">Tauri v2 Desktop App</text>
+  <text x="80" y="188" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11.5">Native WKWebView + React/TS</text>
+
+  <rect x="316" y="142" width="232" height="66" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="332" y="168" fill="#f8fafc" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">macOS Menu Bar Tray</text>
+  <text x="332" y="188" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11.5">Live APFS Free + Low-Disk Alert</text>
+
+  <rect x="568" y="142" width="232" height="66" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="584" y="168" fill="#f8fafc" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">xcleaner CLI (clap)</text>
+  <text x="584" y="188" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11.5">scan · clean · laravel · space · doctor</text>
+
+  <rect x="820" y="142" width="236" height="66" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="836" y="168" fill="#f8fafc" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">macOS launchd Agent</text>
+  <text x="836" y="188" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11.5">Scheduled Tier-1 Safe Auto-Clean</text>
+
+  <!-- Connectors Row 1 -> Row 2 -->
+  <line x1="180" y1="208" x2="180" y2="258" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+  <line x1="432" y1="208" x2="432" y2="258" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+  <line x1="684" y1="208" x2="684" y2="258" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+  <line x1="820" y1="175" x2="800" y2="175" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Row 2: xcleaner-core -->
+  <rect x="44" y="262" width="1032" height="222" rx="14" fill="#131a24" stroke="url(#accent)" stroke-width="1.8"/>
+  <text x="64" y="288" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="0.06em">CRATES/XCLEANER-CORE — PURE RUST ENGINE (ZERO GUI DEPENDENCIES)</text>
+
+  <!-- Scanners Box -->
+  <rect x="64" y="304" width="320" height="160" rx="10" fill="#0f172a" stroke="#1e3a5f"/>
+  <text x="80" y="328" fill="#38bdf8" font-family="-apple-system, sans-serif" font-size="13.5" font-weight="700">7 Parallel Scanners (Rayon)</text>
+  <text x="80" y="352" fill="#cbd5e1" font-family="ui-monospace, Menlo, monospace" font-size="11.5">• laravel.rs (Herd projects + logs)</text>
+  <text x="80" y="370" fill="#cbd5e1" font-family="ui-monospace, Menlo, monospace" font-size="11.5">• herd_services.rs (Nginx/PG/MySQL/Redis)</text>
+  <text x="80" y="388" fill="#cbd5e1" font-family="ui-monospace, Menlo, monospace" font-size="11.5">• app_updaters.rs (Sparkle/ShipIt/Moz)</text>
+  <text x="80" y="406" fill="#cbd5e1" font-family="ui-monospace, Menlo, monospace" font-size="11.5">• dev_tools.rs (IDE logs &amp; CachedData)</text>
+  <text x="80" y="424" fill="#cbd5e1" font-family="ui-monospace, Menlo, monospace" font-size="11.5">• macos_system.rs (Logs + Brew cleanup)</text>
+  <text x="80" y="442" fill="#cbd5e1" font-family="ui-monospace, Menlo, monospace" font-size="11.5">• heavy_dev.rs + space_lens.rs (APFS)</text>
+
+  <!-- Safety Engine Box -->
+  <rect x="404" y="304" width="320" height="160" rx="10" fill="#0f172a" stroke="#065f46"/>
+  <text x="420" y="328" fill="#34d399" font-family="-apple-system, sans-serif" font-size="13.5" font-weight="700">Defense-in-Depth Safety Guards</text>
+  <text x="420" y="352" fill="#cbd5e1" font-family="-apple-system, sans-serif" font-size="12">• Immutable Denylist (.env, DB, SSH, Herd)</text>
+  <text x="420" y="372" fill="#cbd5e1" font-family="-apple-system, sans-serif" font-size="12">• Canonical Symlink-Escape Prevention</text>
+  <text x="420" y="392" fill="#cbd5e1" font-family="-apple-system, sans-serif" font-size="12">• Git-Tracked File Guard (git ls-files)</text>
+  <text x="420" y="412" fill="#cbd5e1" font-family="-apple-system, sans-serif" font-size="12">• lsof +fg O_APPEND Verification</text>
+  <text x="420" y="432" fill="#cbd5e1" font-family="-apple-system, sans-serif" font-size="12">• Active Updater PID &amp; product.json Guard</text>
+  <text x="420" y="452" fill="#cbd5e1" font-family="-apple-system, sans-serif" font-size="12">• Opt-In Root Truncate (.log only)</text>
+
+  <!-- Executor & Telemetry Box -->
+  <rect x="744" y="304" width="312" height="160" rx="10" fill="#0f172a" stroke="#312e81"/>
+  <text x="760" y="328" fill="#a5b4fc" font-family="-apple-system, sans-serif" font-size="13.5" font-weight="700">Executor, Telemetry &amp; Audit</text>
+  <text x="760" y="352" fill="#cbd5e1" font-family="-apple-system, sans-serif" font-size="12">• Dry-Run Preview (0 Disk Mutation)</text>
+  <text x="760" y="372" fill="#cbd5e1" font-family="-apple-system, sans-serif" font-size="12">• Truncate In-Place (Keeps Inode &amp; Perms)</text>
+  <text x="760" y="392" fill="#cbd5e1" font-family="-apple-system, sans-serif" font-size="12">• Reversible macOS Trash (Tier 2 Caution)</text>
+  <text x="760" y="412" fill="#cbd5e1" font-family="-apple-system, sans-serif" font-size="12">• APFS statvfs + st_blocks * 512 + tmutil</text>
+  <text x="760" y="432" fill="#cbd5e1" font-family="-apple-system, sans-serif" font-size="12">• Bounded JSONL Audit Log (max 2 MB)</text>
+  <text x="760" y="452" fill="#cbd5e1" font-family="-apple-system, sans-serif" font-size="12">• Server-Side Scan Cache (No Path Forgery)</text>
+
+  <!-- Arrows inside Core -->
+  <line x1="384" y1="384" x2="404" y2="384" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+  <line x1="724" y1="384" x2="744" y2="384" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+
+  <!-- Row 3: macOS APFS & Herd Target Layer -->
+  <rect x="44" y="512" width="1032" height="76" rx="14" fill="#161b22" stroke="#263042" stroke-width="1.5"/>
+  <text x="64" y="538" fill="#94a3b8" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.06em">VERIFIED TARGETS (ZERO IMPACT ON SOURCE CODE, DATABASES, VENDOR, OR HERD CONFIG)</text>
+  <text x="64" y="566" fill="#e2e8f0" font-family="-apple-system, sans-serif" font-size="13">Laravel storage/logs &amp; Debugbar   ·   Herd / PostgreSQL / MySQL / Redis Logs   ·   Sparkle &amp; ShipIt Updaters   ·   IDE CachedData   ·   Homebrew &amp; APFS Space Lens</text>
+
+  <line x1="560" y1="484" x2="560" y2="510" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

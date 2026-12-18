@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/xcleaner-core",
+    "crates/xcleaner-cli",
+    "src-tauri",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Rasyid Abdul Halim"]
+license = "MIT"
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+panic = "abort"
